@@ -67,9 +67,9 @@ To reproduce the data preparation from the beginning, download the original Glob
 
 ## Project Status
 
-**In progress**
+**Completed**
 
-Completed:
+
 - Data preparation and cleaning
 - Descriptive statistics
 - Outlier investigation
@@ -77,13 +77,11 @@ Completed:
 - Standardisation
 - Correlation and partial correlation analysis
 - KMO assessment
-
-Next stages:
 - Principal Component Analysis
 - Factor Analysis
 - Cluster Analysis
 
-The results and documentation will be updated as the analysis progresses.
+
 
 ## Data Source
 
